@@ -1,0 +1,3 @@
+Simulador experimental, sem envio de ordens. Saldo virtual fixo 100000. Uma posicao virtual por vez. Rompimento M15, stop nominal 1 ATR, alvo 2 ATR, saida apos 60 minutos. Bid/Ask observados, sem comissao ou slippage adicional. Limites UTC, persistencia local; nao apague estado.json durante o teste. Se o relogio do servidor divergir, novas entradas ficam bloqueadas. Nao corrige automaticamente o fuso. Stops por amostragem a cada 10 segundos podem ultrapassar limites. Sem IA treinada, sem painel grafico, sem garantia de lucro. Ctrl+C interrompe monitoramento; posicao virtual permanece no estado. Nao execute duas instancias.
+
+Versao 3.6.1: offset fixo +7200 segundos observado no servidor. Se mudar, bloquear e diagnosticar novamente. Simulacao apenas.
